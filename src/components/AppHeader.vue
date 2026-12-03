@@ -1,5 +1,5 @@
 <template>
-    <header class="sticky top-0 z-50 flex h-12 backdrop-blur border-slate-200 px-8 items-center justify-between px-6 bg-white border-b border-gray-200">
+    <header class="sticky top-0 z-50 flex h-12 backdrop-blur border-slate-200 items-center justify-between px-6 bg-white border-b border-gray-200">
         <!-- Left: Company Logo -->
         <RouterLink to="/" class="inline-flex items-center gap-2.5 no-underline text-gray-900 font-bold text-lg" aria-label="Home">
         <img
